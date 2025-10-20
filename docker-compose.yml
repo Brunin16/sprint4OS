@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  sprint4os-app:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - ./data:/var/lib/sprint4os
